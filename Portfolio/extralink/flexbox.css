@@ -1,0 +1,24 @@
+.card {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: greenyellow;
+  width: 900px;
+  height: 450px;
+  border: 2px solid black;
+  border-radius: 8px;
+}
+.card1 {
+  border: 2px solid black;
+  color: blue;
+  background-color: goldenrod;
+  text-align: center;
+  width: 210px;
+  height: 400px;
+  border-radius: 20px;
+}
+.navbar a {
+  background-color: rgb(218, 32, 209);
+  border: 2px;
+  color: black;
+}

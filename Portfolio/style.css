@@ -1,0 +1,88 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+.navdesign {
+  /* padding: 10px; */
+  border-radius: 5px;
+  box-shadow: 0 15px 30px rgb(218, 240, 96);
+}
+.display-4 {
+  text-shadow: 0 3px 2px rgba(233, 24, 104, 0.925);
+}
+.bgheader {
+  background: linear-gradient(-45deg, #ecbaad, #ef98fa, #82daf5);
+  background-size: 400% 400%;
+  animation: gradientShift 6s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.card-body img {
+  max-height: 180px;
+  object-fit: cover;
+  width: 100%;
+}
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none; /* Optional: cleaner look */
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card-body img {
+  border-radius: 10px;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+.card-body img:hover {
+  transform: scale(1.05);
+}
+
+.card-title {
+  font-weight: 600;
+}
+
+.btn-primary {
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+#about {
+  background: linear-gradient(to right, #e0eafc, #cfdef3);
+}
+.about-img {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  box-shadow: 0 10px 20px rgba(6, 170, 247, 0.918);
+}
+
+.about-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(233, 81, 81, 0.918);
+}
+.about-img {
+  border-radius: 10%;
+  border: 4px solid #e40d0d50;
+}
